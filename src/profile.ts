@@ -42,7 +42,16 @@ export interface OpenSourceProject {
   tags: string[];
 }
 
-export type FeaturedProject = CaseStudy | OpenSourceProject;
+export interface MarketplacePlugin {
+  kind: "plugin";
+  title: string;
+  marketplace: string;
+  description: string;
+  tags: string[];
+  url: string;
+}
+
+export type FeaturedProject = CaseStudy | OpenSourceProject | MarketplacePlugin;
 
 export const featuredProjects: FeaturedProject[] = [
   {
@@ -75,10 +84,13 @@ export const featuredProjects: FeaturedProject[] = [
   { kind: "open-source", title: "pebble", repository: "pebble", tags: ["macOS", "Ollama"] },
   { kind: "open-source", title: "minipad", repository: "minipad", tags: ["Next.js", "Prisma", "SQLite"] },
   {
-    kind: "open-source",
-    title: "cv-generator",
-    repository: "cv-generator-tanstack-start",
-    tags: ["TanStack Start", "React", "Tailwind"],
+    kind: "plugin",
+    title: "DevPulse",
+    marketplace: "Omarchy plugin · Verified",
+    description:
+      "Local dev servers, Git context, Docker ports, and resource usage in one keyboard-first dashboard.",
+    tags: ["QuickShell", "Bar widget", "Docker"],
+    url: "https://plugins.omarchy.org/plugin.html?id=io.github.gashiartim.devpulse",
   },
 ];
 

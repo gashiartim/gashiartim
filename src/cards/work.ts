@@ -55,6 +55,9 @@ function projectDetails(project: FeaturedProject, snapshot: GithubSnapshot) {
       url: project.url,
     };
   }
+  if (project.kind === "plugin") {
+    return { kicker: project.marketplace, description: project.description, url: project.url };
+  }
   const repository = snapshot.repositories[project.repository];
   const stars = repository?.stars ?? 0;
   return {
