@@ -15,10 +15,12 @@ import { FontBook } from "./fonts.ts";
 import { fetchGithubSnapshot } from "./github.ts";
 import { certification, links, profile } from "./profile.ts";
 import { ASSET_DIRECTORY, renderReadme, type ReadmeImage } from "./readme.ts";
+import { postsWithFallback } from "./post-cache.ts";
 import { fetchPosts } from "./rss.ts";
 
 const ROOT = new URL("..", import.meta.url).pathname;
 const POST_LIMIT = 3;
+const POST_CACHE = join(ROOT, "data", "posts.json");
 
 function requireToken(): string {
   const token = process.env.GITHUB_TOKEN ?? process.env.GH_TOKEN;
@@ -40,7 +42,7 @@ function writeAssets(cards: Card[]): void {
 async function main(): Promise<void> {
   const [snapshot, posts] = await Promise.all([
     fetchGithubSnapshot(profile.login, requireToken()),
-    fetchPosts(profile.feedUrl, POST_LIMIT),
+    postsWithFallback(POST_CACHE, () => fetchPosts(profile.feedUrl, POST_LIMIT)),
   ]);
   const context: CardContext = { fonts: new FontBook(join(ROOT, "fonts")), now: new Date() };
 
