@@ -5,8 +5,8 @@ Applies to every repository under `gashiartim`.
 ## Rules
 
 1. **Characters.** Lowercase `a-z`, digits `0-9` and `-` only. No dots, no underscores, no capitals.
-2. **Name.** Use the product or brand name. For client work, use the client's domain without the TLD (`praxis-dobra.de` → `praxis-dobra`).
-3. **One repository.** When a project has one repository, use the plain name (`kordon`, `minipad`).
+2. **Name.** Use the product or brand name. For client work, use the client's domain without the TLD (`acme-clinic.de` → `acme-clinic`).
+3. **One repository.** When a project has one repository, use the plain name (`minipad`, `devpulse`).
 4. **Several repositories.** Add one part suffix from this set:
 
    | Suffix | Use |
