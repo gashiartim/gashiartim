@@ -1,5 +1,19 @@
-# Artim Gashi
-
-Senior Fullstack Engineer: React, Next.js, Astro, Node.js. Under 10 years building products for teams in Europe and the US.
-
-🌐 Portfolio: https://www.artimgashi.dev
+<!-- profile:start -->
+<div align="center">
+<a href="https://www.artimgashi.dev"><img src="./assets/header.svg" alt="Artim Gashi, Senior Fullstack Engineer in Prishtina, Kosovo. React, Next.js and AI agents, for teams in Europe and the US." width="100%" align="top"></a>
+<a href="https://www.artimgashi.dev"><img src="./assets/link-1.svg" alt="Portfolio" width="25%" align="top"></a><a href="https://www.linkedin.com/in/artimgashi"><img src="./assets/link-2.svg" alt="LinkedIn" width="25%" align="top"></a><a href="https://x.com/artimgashi_"><img src="./assets/link-3.svg" alt="X" width="25%" align="top"></a><a href="https://www.artimgashi.dev/artim-gashi-cv.pdf"><img src="./assets/link-4.svg" alt="CV" width="25%" align="top"></a>
+<img src="./assets/intro.svg" alt="I build web products with React, Next.js and TypeScript, and now AI agents with the Claude API and MCP. Since 2023 I work on the frontend of large sports sites: Serie A, WSL Football and the All Blacks. Under 10 years of experience. 20+ shipped projects. Open for new projects." width="100%" align="top">
+<img src="./assets/stats.svg" alt="On GitHub: 5,454 contributions, 12 mo, 13 merged prs, 45 stars earned, 24 followers" width="100%" align="top">
+<img src="./assets/contributions-city.svg" alt="5,454 contributions in the last 12 months, shown as a 3D city" width="100%" align="top">
+<img src="./assets/section-work.svg" alt="Selected work" width="100%" align="top">
+<a href="https://www.artimgashi.dev/works/adscribe"><img src="./assets/project-1.svg" alt="Case study · Contract. AdScribe: An AI co-pilot for recruiters that writes job adverts, parses CVs and creates branded candidate profiles." width="50%" align="top"></a><a href="https://www.artimgashi.dev/works/maxsim"><img src="./assets/project-2.svg" alt="Case study · eSIM store. MaxSim: Website and shop for an eSIM provider for travelers: plan catalog, coverage map, device check and Paysera checkout." width="50%" align="top"></a>
+<a href="https://www.artimgashi.dev/works/reliva"><img src="./assets/project-3.svg" alt="Case study · Own product. Reliva: Software for dental clinics to manage patient records, appointments and daily admin work." width="50%" align="top"></a><a href="https://github.com/gashiartim/pebble"><img src="./assets/project-4.svg" alt="Open source · stars: 11. pebble: Menu-bar text-polish tool that rewrites your clipboard with a local Ollama model. One global shortcut, seven presets, no cloud." width="50%" align="top"></a>
+<a href="https://github.com/gashiartim/minipad"><img src="./assets/project-5.svg" alt="Open source · stars: 7. minipad: Local-first notepad with real-time sync across browser tabs. Built with Next.js, Prisma, and SQLite." width="50%" align="top"></a><a href="https://github.com/gashiartim/cv-generator-tanstack-start"><img src="./assets/project-6.svg" alt="Open source · stars: 2. cv-generator: Client-side CV builder with live preview and PDF export. Built with TanStack Start, React, and Tailwind CSS." width="50%" align="top"></a>
+<img src="./assets/stack.svg" alt="Stack: Frontend: React, Next.js, Astro, TypeScript, React Native; Backend: Node.js, NestJS, Supabase, PostgreSQL; AI: Claude API, MCP servers" width="100%" align="top">
+<a href="https://www.credly.com/badges/8ed0fdc4-bac0-4536-b981-2d106b675548"><img src="./assets/certification.svg" alt="Certification: Claude Certified Developer – Foundations, Anthropic, issued Dec 2026" width="100%" align="top"></a>
+<img src="./assets/section-writing.svg" alt="Writing" width="100%" align="top">
+<a href="https://www.artimgashi.dev/blog/claude-code-estimation-trap/"><img src="./assets/post-1.svg" alt="Claude Code Helps. It Doesn't Replace Your Judgment. (Jun 2026)" width="100%" align="top"></a>
+<a href="https://www.artimgashi.dev/blog/building-adscribe-ai-recruitment-tool/"><img src="./assets/post-2.svg" alt="Building AdScribe: What I Learned on an AI Tool for Recruiters (Jan 2026)" width="100%" align="top"></a>
+<a href="https://www.artimgashi.dev"><img src="./assets/footer.svg" alt="Open for new projects. artimgashi.dev" width="100%" align="top"></a>
+</div>
+<!-- profile:end -->
